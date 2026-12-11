@@ -789,3 +789,31 @@ a {
     padding: 15px;
   }
 }
+/* MOBILE ADMIN DASHBOARD FIX */
+
+@media (max-width: 700px) {
+  .admin-page {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    padding: 15px;
+  }
+
+  .admin-property-section {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 15px;
+  }
+
+  .admin-table-wrap {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .admin-table {
+    min-width: 650px;
+  }
+}
